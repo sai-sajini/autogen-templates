@@ -1,0 +1,40 @@
+{
+  "llm_config": {
+    "provider": "github",
+    "endpoint": "https://models.inference.ai.azure.com",
+    "model": "gpt-4o",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "timeout": 60,
+    "cache_seed": null
+  },
+  "agent_config": {
+    "max_consecutive_auto_reply": 10,
+    "human_input_mode": "NEVER",
+    "code_execution_config": {
+      "use_docker": false,
+      "work_dir": "./workspace",
+      "timeout": 60,
+      "last_n_messages": 3
+    }
+  },
+  "group_chat_config": {
+    "max_round": 12,
+    "admin_name": "Admin",
+    "speaker_selection_method": "auto"
+  },
+  "rag_config": {
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "collection_name": "autogen_docs",
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "database": {
+    "path": "./data/conversations.db"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "./logs/autogen.log",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  }
+}

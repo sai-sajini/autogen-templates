@@ -1,0 +1,43 @@
+# AutoGen Multi-Agent System Requirements
+
+# Core AutoGen packages
+pyautogen>=0.2.0
+autogen-agentchat>=0.4.0
+autogen-core>=0.4.0
+autogen-ext>=0.4.0
+
+# Azure AI Inference (for GitHub Models)
+azure-ai-inference>=1.0.0
+azure-core>=1.29.0
+
+# Web Interface
+streamlit>=1.28.0
+streamlit-chat>=0.1.1
+
+# RAG and Vector Database
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+langchain>=0.1.0
+langchain-community>=0.0.10
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+pydantic>=2.0.0
+
+# Database
+sqlite3  # Built-in with Python
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Logging and Monitoring
+loguru>=0.7.0
